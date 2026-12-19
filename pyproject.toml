@@ -1,0 +1,19 @@
+[project]
+name = "hidden-ones-translator"
+version = "1.0.0"
+description = "Real-time GPU OCR screen translator overlay & 3-star ShuFa Training puzzle solver for The Hidden Ones (异人之下)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+    "PySide6>=6.7.0",
+    "mss>=9.0.1",
+    "httpx>=0.27.0",
+    "Pillow>=10.0.0",
+    "opencv-python-headless>=4.9.0",
+    "numpy>=1.26.0",
+    "rapidocr-onnxruntime>=1.3.0",
+]
+
+[project.scripts]
+hidden-ones-translator = "app.main:main"

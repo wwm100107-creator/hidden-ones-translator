@@ -1,0 +1,26 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Runtime user data, cache & secrets (never commit API keys!)
+data/config.json
+data/translation_cache.db
+data/user_glossary.json
+*.db
+*.sqlite
+*.log
+
+# Packaging & IDE
+build/
+dist/
+*.egg-info/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
